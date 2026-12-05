@@ -1,0 +1,119 @@
+{
+ "site": "efinancialcareers",
+ "term": "commercial",
+ "location": "Montpellier",
+ "started": "2026-11-20T03:00:04Z",
+ "login": "connecté",
+ "logged_in": true,
+ "search_url": "https://www.efinancialcareers.fr/jobs",
+ "sort": "trié par date",
+ "links_found": 20,
+ "reached": [
+  {
+   "offer": {
+    "href": "https://www.efinancialcareers.fr/emploi-France-Le_Relecq-Kerhuon-Responsable_dApplication_Projets_-_Data_Management_HF.id23444362",
+    "text": "Responsable d'Application Projets - Data Management H/F"
+   },
+   "kind": "www.efinancialcareers.fr",
+   "shape": {
+    "url": "https://www.efinancialcareers.fr/emploi-France-Le_Relecq-Kerhuon-Responsable_dApplication_Projets_-_Data_Management_HF.id23444362?apply=true",
+    "host": "www.efinancialcareers.fr",
+    "title": "Responsable d'Application Projets - Data Management H/F | Le Relecq-Kerhuon FR",
+    "n": 2,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "firstname",
+      "t": "text",
+      "req": false,
+      "l": "Prénom *",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "lastname",
+      "t": "text",
+      "req": false,
+      "l": "Nom *",
+      "opts": null
+     }
+    ],
+    "body": "Offres d’emploi Actu Forum Entreprises 2 Espace Recruteurs Responsable d'Application Projets - Data Management H/F Crédit Mutuel Arkéa Le Relecq-Kerhuon, France Postuler Sauvegardé"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://www.efinancialcareers.fr/emploi-France-Le_Relecq-Kerhuon-Juriste_protection_des_donn%C3%A9es_personnelles.id23607355",
+    "text": "Juriste protection des données personnelles"
+   },
+   "kind": "www.efinancialcareers.fr",
+   "shape": {
+    "url": "https://www.efinancialcareers.fr/emploi-France-Le_Relecq-Kerhuon-Juriste_protection_des_donn%C3%A9es_personnelles.id23607355?apply=true",
+    "host": "www.efinancialcareers.fr",
+    "title": "Juriste protection des données personnelles | Le Relecq-Kerhuon FR",
+    "n": 2,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "firstname",
+      "t": "text",
+      "req": false,
+      "l": "Prénom *",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "lastname",
+      "t": "text",
+      "req": false,
+      "l": "Nom *",
+      "opts": null
+     }
+    ],
+    "body": "Offres d’emploi Actu Forum Entreprises 2 Espace Recruteurs Juriste protection des données personnelles Crédit Mutuel Arkéa Le Relecq-Kerhuon, France Postuler Sauvegardée Mise en li"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://www.efinancialcareers.fr/emploi-France-Le_Relecq-Kerhuon-LeadTech_FullStack_HF.id23596726",
+    "text": "LeadTech FullStack H/F"
+   },
+   "kind": "www.efinancialcareers.fr",
+   "shape": {
+    "url": "https://www.efinancialcareers.fr/emploi-France-Le_Relecq-Kerhuon-LeadTech_FullStack_HF.id23596726?apply=true",
+    "host": "www.efinancialcareers.fr",
+    "title": "LeadTech FullStack H/F | Le Relecq-Kerhuon FR",
+    "n": 2,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "firstname",
+      "t": "text",
+      "req": false,
+      "l": "Prénom *",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "lastname",
+      "t": "text",
+      "req": false,
+      "l": "Nom *",
+      "opts": null
+     }
+    ],
+    "body": "Offres d’emploi Actu Forum Entreprises 2 Espace Recruteurs LeadTech FullStack H/F Crédit Mutuel Arkéa Le Relecq-Kerhuon, France Postuler Sauvegardée Mise en ligne il y a 6 jours CD"
+   }
+  }
+ ],
+ "skipped": [],
+ "forms_reached": 3,
+ "login_note": "vérifié à la main sur une page protégée (session active)",
+ "login_stale_verdict": "bouton connexion introuvable"
+}

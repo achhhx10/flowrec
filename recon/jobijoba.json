@@ -1,0 +1,48 @@
+{
+ "site": "jobijoba",
+ "term": "commercial",
+ "location": "Montpellier",
+ "started": "2026-11-20T02:12:48Z",
+ "login": "connecté",
+ "logged_in": true,
+ "credentials_saved": "demandé à Chrome",
+ "search_url": "https://www.jobijoba.com/fr/emploi/Commercial/Montpellier",
+ "sort": "tri par date non proposé",
+ "links_found": 27,
+ "reached": [],
+ "skipped": [
+  {
+   "text": "Il y a 3 h - Vous recommandez notre gamme de produits et solutions au service de",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - Rejoignez SFIC, enseigne du groupe Saint-Gobain spécialisée dans le",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - Et réactif(ve), votre mission est de développer et pérenniser votre",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - Rejoignez SFIC, enseigne du groupe Saint-Gobain spécialisée dans le",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - Rejoignez SFIC, enseigne du groupe Saint-Gobain spécialisée dans le",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - Nos usines de fabrication recherche son/sa Commercial(e) Itinérant(",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - L’équipe de l’agence POINT.P Villefranche de Rouergue recherche son",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Il y a 3 h - Vous recommandez notre gamme de produits et solutions au service de",
+   "why": "aucun bouton"
+  }
+ ],
+ "forms_reached": 0
+}

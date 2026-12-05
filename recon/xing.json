@@ -1,0 +1,174 @@
+{
+ "site": "xing",
+ "term": "commercial",
+ "location": "Neuchâtel",
+ "started": "2026-11-20T03:12:00Z",
+ "login": "connecté",
+ "logged_in": true,
+ "search_url": "https://www.xing.com/jobs/search/ki?keywords=commercial&location=Neuch%C3%A2tel&id=9e3736812750e4db5b69c2ee442eb966",
+ "sort": "tri par date non proposé",
+ "links_found": 16,
+ "reached": [
+  {
+   "offer": {
+    "href": "https://www.xing.com/jobs/bern-commercial-director-100-158195791",
+    "text": "Commercial Director (m/w/d) 100% Elis (Suisse) AG Bern Full-time CHF 111,000 – C"
+   },
+   "kind": "www.xing.com",
+   "shape": {
+    "url": "https://www.xing.com/jobs/custom-apply/bern-commercial-director-100-158195791?",
+    "host": "www.xing.com",
+    "title": "Apply for Commercial Director (m/w/d) 100% - XING",
+    "n": 5,
+    "fields": [
+     {
+      "tag": "input",
+      "n": "firstName.value",
+      "id": "react-aria9332918174-_r_4_",
+      "t": "text",
+      "req": false,
+      "l": "First name",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "lastName.value",
+      "id": "react-aria9332918174-_r_6_",
+      "t": "text",
+      "req": false,
+      "l": "Last name",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "email.value",
+      "id": "react-aria9332918174-_r_8_",
+      "t": "text",
+      "req": false,
+      "l": "E-mail address",
+      "opts": null
+     },
+     {
+      "tag": "select",
+      "n": "phone.value.countryCode",
+      "id": "react-aria9332918174-_r_a_",
+      "t": "select-one",
+      "req": false,
+      "l": "Country code",
+      "opts": [
+       "Afghanistan (+93)",
+       "Albania (+355)",
+       "Algeria (+213)",
+       "American Samoa (+1684)",
+       "Andorra (+376)",
+       "Angola (+244)",
+       "Anguilla (+1264)",
+       "Antarctica (+672)"
+      ]
+     },
+     {
+      "tag": "input",
+      "n": "phone.value.phoneNumber",
+      "id": "react-aria9332918174-_r_c_",
+      "t": "text",
+      "req": false,
+      "l": "Phone number",
+      "opts": null
+     }
+    ],
+    "body": "Personal information Your application for the role of Commercial Director (m/w/d) 100% at Elis (Suisse) AG Step 1 of 4 How can Elis (Suisse) AG contact you? Your name First name La"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://www.xing.com/jobs/ittigen-geschaeftsfuehrer-partner-153252655",
+    "text": "Geschäftsführer/in als Partner motion tools GmbH Ittigen Full-time CHF 102,500 –"
+   },
+   "kind": "www.xing.com",
+   "shape": {
+    "url": "https://www.xing.com/jobs/custom-apply/ittigen-geschaeftsfuehrer-partner-153252655?",
+    "host": "www.xing.com",
+    "title": "Apply for Geschäftsführer/in als Partner - XING",
+    "n": 5,
+    "fields": [
+     {
+      "tag": "input",
+      "n": "firstName.value",
+      "id": "react-aria9319115609-_r_4_",
+      "t": "text",
+      "req": false,
+      "l": "First name",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "lastName.value",
+      "id": "react-aria9319115609-_r_6_",
+      "t": "text",
+      "req": false,
+      "l": "Last name",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "email.value",
+      "id": "react-aria9319115609-_r_8_",
+      "t": "text",
+      "req": false,
+      "l": "E-mail address",
+      "opts": null
+     },
+     {
+      "tag": "select",
+      "n": "phone.value.countryCode",
+      "id": "react-aria9319115609-_r_a_",
+      "t": "select-one",
+      "req": false,
+      "l": "Country code",
+      "opts": [
+       "Afghanistan (+93)",
+       "Albania (+355)",
+       "Algeria (+213)",
+       "American Samoa (+1684)",
+       "Andorra (+376)",
+       "Angola (+244)",
+       "Anguilla (+1264)",
+       "Antarctica (+672)"
+      ]
+     },
+     {
+      "tag": "input",
+      "n": "phone.value.phoneNumber",
+      "id": "react-aria9319115609-_r_c_",
+      "t": "text",
+      "req": false,
+      "l": "Phone number",
+      "opts": null
+     }
+    ],
+    "body": "Personal information Your application for the role of Geschäftsführer/in als Partner at motion tools GmbH Step 1 of 4 How can motion tools GmbH contact you? Your name First name La"
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "text": "Commercial Director - Bern (m/f/d) Sanoptis Bern Full-time CHF 99,000 – CHF 168,",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Apprentice - Employé de commerce CFC (m/f/d) Merck Serono SA Corsier-sur-Vevey F",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Kaufmännische Allrounderin (w/m/d) 60-100% Dialog Personal AG Bern Full-time CHF",
+   "why": "aucun bouton"
+  },
+  {
+   "text": "Apply without docs Insite™ Manager (technique et commercial) Rubix GmbH Romont F",
+   "why": "pas de formulaire"
+  }
+ ],
+ "forms_reached": 2,
+ "login_note": "vérifié à la main sur une page protégée (session active)",
+ "login_stale_verdict": "bouton connexion introuvable"
+}

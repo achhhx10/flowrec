@@ -1,0 +1,8 @@
+# Traces contain personal data: names, phones, letters. Never commit them.
+traces/
+runs/
+workflows/*.vars.yml
+.venv/
+__pycache__/
+*.pyc
+.selftest-*/

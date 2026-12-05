@@ -1,0 +1,182 @@
+{
+ "site": "lesjeudis",
+ "term": "developpeur-backend",
+ "location": "montpellier",
+ "started": "2026-11-20T02:25:53Z",
+ "login": "connecté",
+ "logged_in": true,
+ "search_url": "https://lesjeudis.com/emploi/developpeur-backend/montpellier",
+ "sort": "tri par date non proposé",
+ "links_found": 9,
+ "reached": [
+  {
+   "offer": {
+    "href": "https://lesjeudis.com/offers/developpeur-backend-h-f-77892f4b",
+    "text": "NEXTON"
+   },
+   "kind": "lesjeudis.com",
+   "shape": {
+    "url": "https://lesjeudis.com/offers/developpeur-backend-h-f-77892f4b",
+    "host": "lesjeudis.com",
+    "title": "Developpeur Backend H/F — NEXTON | LesJeudis",
+    "n": 5,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-first-name",
+      "t": "text",
+      "req": false,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-last-name",
+      "t": "text",
+      "req": false,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-email",
+      "t": "email",
+      "req": false,
+      "l": "Adresse email",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": null,
+      "t": "checkbox",
+      "req": false,
+      "l": "J’accepte les conditions générales d’uti",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": null,
+      "t": "checkbox",
+      "req": false,
+      "l": "J’accepte que mon CV et mes informations",
+      "opts": null
+     }
+    ],
+    "body": "Offres Entreprises Outils Blog Espace recruteur Se connecter Retour aux offres Developpeur Backend H/F Développeur Backend CDI Présentiel Temps plein NEXTON Montpellier (34) Publié"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://lesjeudis.com/offers/developpeur-back-end-java-h-f-72b5063c",
+    "text": "Synanto"
+   },
+   "kind": "lesjeudis.com",
+   "shape": {
+    "url": "https://lesjeudis.com/offers/developpeur-back-end-java-h-f-72b5063c",
+    "host": "lesjeudis.com",
+    "title": "Développeur Back-end Java (H/F) — Synanto | LesJeudis",
+    "n": 4,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-first-name",
+      "t": "text",
+      "req": false,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-last-name",
+      "t": "text",
+      "req": false,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-email",
+      "t": "email",
+      "req": false,
+      "l": "Adresse email",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": null,
+      "t": "checkbox",
+      "req": false,
+      "l": "J’accepte les conditions générales d’uti",
+      "opts": null
+     }
+    ],
+    "body": "Offres Entreprises Outils Blog Espace recruteur Se connecter Retour aux offres Développeur Back-end Java (H/F) Développeur Backend CDI Présentiel Temps plein Synanto Montpellier (3"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://lesjeudis.com/offers/developpeur-back-end-f-h-57b9b9da",
+    "text": "Crédit Agricole S.A."
+   },
+   "kind": "lesjeudis.com",
+   "shape": {
+    "url": "https://lesjeudis.com/offers/developpeur-back-end-f-h-57b9b9da",
+    "host": "lesjeudis.com",
+    "title": "Développeur Back-end (F/H) — Crédit Agricole S.A. | LesJeudis",
+    "n": 4,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-first-name",
+      "t": "text",
+      "req": false,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-last-name",
+      "t": "text",
+      "req": false,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "direct-apply-email",
+      "t": "email",
+      "req": false,
+      "l": "Adresse email",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": null,
+      "t": "checkbox",
+      "req": false,
+      "l": "J’accepte les conditions générales d’uti",
+      "opts": null
+     }
+    ],
+    "body": "Offres Entreprises Outils Blog Espace recruteur Se connecter Retour aux offres Développeur Back-end (F/H) Développeur Backend CDI Hybride Temps plein Crédit Agricole S.A. Montpelli"
+   }
+  }
+ ],
+ "skipped": [],
+ "forms_reached": 3,
+ "login_note": "vérifié à la main sur une page protégée (session active)",
+ "login_stale_verdict": "échec: identifiants refusés"
+}

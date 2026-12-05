@@ -1,0 +1,49 @@
+{
+ "site": "meteojob",
+ "term": "commercial",
+ "location": "Montpellier",
+ "started": "2026-11-20T02:02:00Z",
+ "login": "connecté",
+ "logged_in": true,
+ "search_url": "https://www.meteojob.com/jobs/meteo",
+ "sort": "tri par date non proposé",
+ "links_found": 20,
+ "reached": [],
+ "skipped": [
+  {
+   "text": "Commercial itinérant B2B et B2C - Aveyron / Lozère / Hérault - F/H",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Ingénieur Études & Développements – C# Full Stack Desktop H/F",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Coordinateur ordonnancement et approvisionnement H/F",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Responsable grands comptes en plasturgie H/F",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Commercial BtoB - Art mural (H/F)",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Responsable de secteur CVC (H/F) - Grand Est (08 au 15/26)",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Assistant commercial H/F",
+   "why": "pas de formulaire"
+  },
+  {
+   "text": "Assistant commercial H/F",
+   "why": "pas de formulaire"
+  }
+ ],
+ "forms_reached": 0,
+ "login_note": "vérifié à la main sur une page protégée (session active)",
+ "login_stale_verdict": "champ identifiant introuvable"
+}

@@ -1,0 +1,54 @@
+{
+ "saved_at": "2026-11-20T13:22:52",
+ "cdp_port": 9333,
+ "profile": "/Users/devops/flowrec-chrome",
+ "forms_total": 20,
+ "sources": {
+  "efinancialcareers": {
+   "login": "connecté",
+   "forms": 3,
+   "search_url": "https://www.efinancialcareers.fr/jobs"
+  },
+  "figaroemploi": {
+   "login": "pas d'identifiants",
+   "forms": 3,
+   "search_url": "https://emploi.lefigaro.fr/recherche/offres-emploi?q=cT1jb21tZXJjaWFsJmpvYkRhdGVzPWFsbCZvcmRlcj1fc2NvcmUmZGlzdGFuY2U9MjA%3D"
+  },
+  "hellowork": {
+   "login": "connecté",
+   "forms": 3,
+   "search_url": "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=commercial&l=Montpellier"
+  },
+  "jobijoba": {
+   "login": "connecté",
+   "forms": 0,
+   "search_url": "https://www.jobijoba.com/fr/emploi/Commercial/Montpellier"
+  },
+  "lesjeudis": {
+   "login": "connecté",
+   "forms": 3,
+   "search_url": "https://lesjeudis.com/emploi/developpeur-backend/montpellier"
+  },
+  "meteojob": {
+   "login": "connecté",
+   "forms": 0,
+   "search_url": "https://www.meteojob.com/jobs/meteo"
+  },
+  "xing": {
+   "login": "connecté",
+   "forms": 2,
+   "search_url": "https://www.xing.com/jobs/search/ki?keywords=commercial&location=Neuch%C3%A2tel&id=9e3736812750e4db5b69c2ee442eb966"
+  }
+ },
+ "next_task": "appliquer le workflow aux 2 autres offres HelloWork (85424738, 85481930)",
+ "selftest": "39/39 (3 passes consécutives)",
+ "compiler_exercised": {
+  "workflow": "workflows/hellowork-candidature.yml",
+  "run_ok_authenticated": "runs/hellowork-candidature-20261120T132049",
+  "steps": 6,
+  "duration_s": 13.7,
+  "profile_mode": "attach",
+  "browser_left_open": true
+ },
+ "chrome_policy": "une seule session Chrome sur le port 9333, un seul onglet ; ne jamais fermer ni relancer entre deux runs"
+}

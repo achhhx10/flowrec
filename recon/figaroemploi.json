@@ -1,0 +1,252 @@
+{
+ "site": "figaroemploi",
+ "term": "commercial",
+ "location": "Montpellier",
+ "started": "2026-11-20T02:44:15Z",
+ "login": "pas d'identifiants",
+ "logged_in": false,
+ "search_url": "https://emploi.lefigaro.fr/recherche/offres-emploi?q=cT1jb21tZXJjaWFsJmpvYkRhdGVzPWFsbCZvcmRlcj1fc2NvcmUmZGlzdGFuY2U9MjA%3D",
+ "sort": "tri par date non proposé",
+ "links_found": 30,
+ "reached": [
+  {
+   "offer": {
+    "href": "https://emploi.lefigaro.fr/offres-emploi/156590717628995102",
+    "text": "Chauffeur Commercial H/F Nouveau ELIS SERVICES Vienne CDI 2008 € mensuels Ne ven"
+   },
+   "kind": "emploi.lefigaro.fr",
+   "shape": {
+    "url": "https://emploi.lefigaro.fr/offres-emploi/156590717628995102",
+    "host": "emploi.lefigaro.fr",
+    "title": "Emploi Chauffeur Commercial H/F - Vienne (38200) sur Figaro Emploi",
+    "n": 7,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__180",
+      "t": "text",
+      "req": false,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__181",
+      "t": "text",
+      "req": false,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__182",
+      "t": "email",
+      "req": false,
+      "l": "Adresse mail",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__183",
+      "t": "tel",
+      "req": false,
+      "l": "Téléphone",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__185",
+      "t": "file",
+      "req": false,
+      "l": "Mon CV",
+      "opts": null
+     },
+     {
+      "tag": "textarea",
+      "n": null,
+      "id": "__BVID__191",
+      "t": "textarea",
+      "req": false,
+      "l": "Lettre de motivation",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__192",
+      "t": "checkbox",
+      "req": false,
+      "l": "Recevoir des offres d'emploi similaires",
+      "opts": null
+     }
+    ],
+    "body": "Le Figaro Politique International Société Vox Économie Sport Faits divers Culture Voyage Style Madame Vin Actualité de l'emploi Offres d'emploi Salaires Créer CV Entreprises Parole"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://emploi.lefigaro.fr/offres-emploi/156590717627969558",
+    "text": "Chauffeur Livreur VL / Chauffeur Livreur Commercial H/F Nouveau ELIS SERVICES Qu"
+   },
+   "kind": "emploi.lefigaro.fr",
+   "shape": {
+    "url": "https://emploi.lefigaro.fr/offres-emploi/156590717627969558",
+    "host": "emploi.lefigaro.fr",
+    "title": "Emploi Chauffeur Livreur VL / Chauffeur Livreur Commercial H/F - Quimper (29000) sur Figaro Emploi",
+    "n": 7,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__180",
+      "t": "text",
+      "req": false,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__181",
+      "t": "text",
+      "req": false,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__182",
+      "t": "email",
+      "req": false,
+      "l": "Adresse mail",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__183",
+      "t": "tel",
+      "req": false,
+      "l": "Téléphone",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__185",
+      "t": "file",
+      "req": false,
+      "l": "Mon CV",
+      "opts": null
+     },
+     {
+      "tag": "textarea",
+      "n": null,
+      "id": "__BVID__191",
+      "t": "textarea",
+      "req": false,
+      "l": "Lettre de motivation",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__192",
+      "t": "checkbox",
+      "req": false,
+      "l": "Recevoir des offres d'emploi similaires",
+      "opts": null
+     }
+    ],
+    "body": "Le Figaro Politique International Société Vox Économie Sport Faits divers Culture Voyage Style Madame Vin Actualité de l'emploi Offres d'emploi Salaires Créer CV Entreprises Parole"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://emploi.lefigaro.fr/offres-emploi/156590653312983695",
+    "text": "Chauffeur Commercial H/F Nouveau ELIS Vienne CDI 22K € à 30K € annuels Ne venez "
+   },
+   "kind": "emploi.lefigaro.fr",
+   "shape": {
+    "url": "https://emploi.lefigaro.fr/offres-emploi/156590653312983695",
+    "host": "emploi.lefigaro.fr",
+    "title": "Emploi Chauffeur Commercial H/F - Vienne (38200) sur Figaro Emploi",
+    "n": 7,
+    "fields": [
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__180",
+      "t": "text",
+      "req": false,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__181",
+      "t": "text",
+      "req": false,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__182",
+      "t": "email",
+      "req": false,
+      "l": "Adresse mail",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__183",
+      "t": "tel",
+      "req": false,
+      "l": "Téléphone",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__185",
+      "t": "file",
+      "req": false,
+      "l": "Mon CV",
+      "opts": null
+     },
+     {
+      "tag": "textarea",
+      "n": null,
+      "id": "__BVID__191",
+      "t": "textarea",
+      "req": false,
+      "l": "Lettre de motivation",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": null,
+      "id": "__BVID__192",
+      "t": "checkbox",
+      "req": false,
+      "l": "Recevoir des offres d'emploi similaires",
+      "opts": null
+     }
+    ],
+    "body": "Le Figaro Politique International Société Vox Économie Sport Faits divers Culture Voyage Style Madame Vin Actualité de l'emploi Offres d'emploi Salaires Créer CV Entreprises Parole"
+   }
+  }
+ ],
+ "skipped": [],
+ "forms_reached": 3
+}

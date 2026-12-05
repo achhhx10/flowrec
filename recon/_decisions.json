@@ -1,0 +1,13 @@
+{
+ "glassdoor": {
+  "decision": "next",
+  "by": "user",
+  "reason": "consigne explicite"
+ },
+ "francetravail": {
+  "decision": "next",
+  "by": "user",
+  "reason": "consigne explicite",
+  "note": "candidat.francetravail.fr redirige vers secours-hp.francetravail.fr/accueil/ — site en maintenance lors du test, en plus de la consigne 'next'."
+ }
+}

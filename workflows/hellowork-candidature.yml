@@ -1,0 +1,181 @@
+# flowrec workflow — generated from traces/parcours-hw
+# Generated, then yours: edit freely. The runner obeys this file,
+# not the trace, so a hand-fix survives the next compile.
+#
+# selectors are an ordered fallback list: first one that resolves to
+# exactly one element wins. `fragile: true` means the last resort is a
+# structural CSS path and the next redesign may break it.
+schema: 1
+name: hellowork-candidature
+description: Enregistré depuis la session « parcours-hw » — 2× open, 2× click, 2× fill.
+source:
+  session: parcours-hw
+  runs:
+  - 20261120T101326Z-00ca
+  recorded_at: '2026-11-20T10:13:27Z'
+  recorder_version: 5934703d23c3
+start_url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=commercial&l=Montpellier
+profile:
+  mode: persistent
+  reuse: true
+variables:
+  first_name:
+    description: valeur de first name
+    required: true
+    example: null
+  last_name:
+    description: valeur de last name
+    required: true
+    example: null
+steps:
+- action: open
+  selectors:
+  - kind: testid
+    value: offerTitle
+    tag: a
+  - kind: label
+    value: 'Voir offre de Commercial H/F à Occitanie, chez Scutum, super recruteur, pour un CDI, avec
+      un salaire de 45 000 - 55 000 '
+    tag: a
+  - kind: aria
+    value: Voir offre de Commercial H/F à Occitanie, chez Scutum, super recruteur, pour un CDI, avec un
+      salaire de 45 000 - 55 000 € / an, en temps plein
+    tag: a
+  - kind: text
+    value: Commercial H/F Scutum Super recruteur
+    tag: a
+  - kind: css
+    value: '#turboSerp > section:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(3) > div >
+      ul > li:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > header > div
+      > a'
+  - kind: css
+    value: turbo-frame:nth-of-type(2) > section:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(3)
+      > div > ul > li:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > header
+      > div > a
+  confidence: 0.98
+  'on': https://www.hellowork.com/fr-fr/emploi/recherche.html?k=commercial&l=Montpellier
+  fragile: true
+- action: open
+  selectors:
+  - kind: testid
+    value: applyButtonHeader
+    tag: a
+  - kind: text
+    value: Postuler
+    tag: a
+  - kind: css
+    value: '#tabs-toolbar-background > div > div:nth-of-type(2) > a'
+  - kind: css
+    value: body > main > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(6) > div > div
+      > div > div > div:nth-of-type(2) > a
+  confidence: 0.98
+  'on': https://www.hellowork.com/fr-fr/emplois/80054820.html
+  fragile: true
+- action: click
+  selectors:
+  - kind: id
+    value: Answer_Firstname_Funnel
+    tag: input
+  - kind: name
+    value: Firstname
+    tag: input
+  - kind: label
+    value: Prénom
+    tag: input
+  - kind: placeholder
+    value: Votre prénom
+    tag: input
+  - kind: css
+    value: '#offer-detail-main-step-form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)
+      > div > div:nth-of-type(1) > input'
+  - kind: css
+    value: div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > turbo-frame
+      > div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)
+      > div > div:nth-of-type(1) > input
+  confidence: 0.9
+  'on': https://www.hellowork.com/fr-fr/emplois/80054820.html#postuler
+  fragile: true
+- action: fill
+  selectors:
+  - kind: id
+    value: Answer_Firstname_Funnel
+    tag: input
+  - kind: name
+    value: Firstname
+    tag: input
+  - kind: label
+    value: Prénom
+    tag: input
+  - kind: placeholder
+    value: Votre prénom
+    tag: input
+  - kind: css
+    value: '#offer-detail-main-step-form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)
+      > div > div:nth-of-type(1) > input'
+  - kind: css
+    value: div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > turbo-frame
+      > div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)
+      > div > div:nth-of-type(1) > input
+  confidence: 0.9
+  value_var: first_name
+  'on': https://www.hellowork.com/fr-fr/emplois/80054820.html#postuler
+  expect:
+    non_empty: true
+  fragile: true
+- action: click
+  selectors:
+  - kind: id
+    value: Answer_LastName_Funnel
+    tag: input
+  - kind: name
+    value: LastName
+    tag: input
+  - kind: label
+    value: Nom
+    tag: input
+  - kind: placeholder
+    value: Votre nom
+    tag: input
+  - kind: css
+    value: '#offer-detail-main-step-form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
+      > div > div:nth-of-type(1) > input'
+  - kind: css
+    value: div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > turbo-frame
+      > div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
+      > div > div:nth-of-type(1) > input
+  confidence: 0.9
+  'on': https://www.hellowork.com/fr-fr/emplois/80054820.html#postuler
+  fragile: true
+- action: fill
+  selectors:
+  - kind: id
+    value: Answer_LastName_Funnel
+    tag: input
+  - kind: name
+    value: LastName
+    tag: input
+  - kind: label
+    value: Nom
+    tag: input
+  - kind: placeholder
+    value: Votre nom
+    tag: input
+  - kind: css
+    value: '#offer-detail-main-step-form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
+      > div > div:nth-of-type(1) > input'
+  - kind: css
+    value: div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > turbo-frame
+      > div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
+      > div > div:nth-of-type(1) > input
+  confidence: 0.9
+  value_var: last_name
+  'on': https://www.hellowork.com/fr-fr/emplois/80054820.html#postuler
+  expect:
+    non_empty: true
+  fragile: true
+stats:
+  events_read: 100
+  steps: 6
+  dropped: 1
+  fragile_steps: 6
+  human_gates: 0

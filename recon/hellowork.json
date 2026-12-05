@@ -1,0 +1,232 @@
+{
+ "site": "hellowork",
+ "term": "commercial",
+ "location": "Montpellier",
+ "started": "2026-11-20T01:50:05Z",
+ "login": "connecté",
+ "logged_in": true,
+ "search_url": "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=commercial&l=Montpellier",
+ "sort": "tri par date non proposé",
+ "links_found": 30,
+ "reached": [
+  {
+   "offer": {
+    "href": "https://www.hellowork.com/fr-fr/emplois/80054820.html",
+    "text": "Commercial H/F Scutum Super recruteur"
+   },
+   "kind": "www.hellowork.com",
+   "shape": {
+    "url": "https://www.hellowork.com/fr-fr/emplois/80054820.html#postuler",
+    "host": "www.hellowork.com",
+    "title": "Offre Emploi CDI Commercial Occitanie - Recrutement par Scutum | Hellowork",
+    "n": 6,
+    "fields": [
+     {
+      "tag": "input",
+      "n": "Firstname",
+      "id": "Answer_Firstname_Funnel",
+      "t": "text",
+      "req": true,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "LastName",
+      "id": "Answer_LastName_Funnel",
+      "t": "text",
+      "req": true,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "Email",
+      "id": "Answer_Email_Funnel",
+      "t": "email",
+      "req": true,
+      "l": "Email",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "JweHashResume",
+      "id": "1cd",
+      "t": "text",
+      "req": true,
+      "l": "CV",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "upload",
+      "id": "8b9",
+      "t": "file",
+      "req": true,
+      "l": "Ajouter mon CV",
+      "opts": null
+     },
+     {
+      "tag": "textarea",
+      "n": "MotivationLetter",
+      "id": "Answer_MotivationLetter_Funnel",
+      "t": "textarea",
+      "req": false,
+      "l": "Message au recruteur",
+      "opts": null
+     }
+    ],
+    "body": "Analyser mon CV Résumer l'offre Trouver mon job Trouver mon entreprise HC Ajouter l'offre aux favoris Le job L'entreprise Postuler Commercial H/F Scutum Super recruteur Occitanie C"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://www.hellowork.com/fr-fr/emplois/85424738.html",
+    "text": "Commercial H/F Synéco Conseil"
+   },
+   "kind": "www.hellowork.com",
+   "shape": {
+    "url": "https://www.hellowork.com/fr-fr/emplois/85424738.html#postuler",
+    "host": "www.hellowork.com",
+    "title": "Offre Emploi CDI Commercial Montpellier (34) - Recrutement par Synéco Conseil | Hellowork",
+    "n": 6,
+    "fields": [
+     {
+      "tag": "input",
+      "n": "Firstname",
+      "id": "Answer_Firstname_Funnel",
+      "t": "text",
+      "req": true,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "LastName",
+      "id": "Answer_LastName_Funnel",
+      "t": "text",
+      "req": true,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "Email",
+      "id": "Answer_Email_Funnel",
+      "t": "email",
+      "req": true,
+      "l": "Email",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "JweHashResume",
+      "id": "06e",
+      "t": "text",
+      "req": true,
+      "l": "CV",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "upload",
+      "id": "584",
+      "t": "file",
+      "req": true,
+      "l": "Ajouter mon CV",
+      "opts": null
+     },
+     {
+      "tag": "textarea",
+      "n": "MotivationLetter",
+      "id": "Answer_MotivationLetter_Funnel",
+      "t": "textarea",
+      "req": false,
+      "l": "Message au recruteur",
+      "opts": null
+     }
+    ],
+    "body": "Analyser mon CV Résumer l'offre Trouver mon job Trouver mon entreprise HC Ajouter l'offre aux favoris Le job L'entreprise Postuler Commercial H/F Synéco Conseil Montpellier - 34 CD"
+   }
+  },
+  {
+   "offer": {
+    "href": "https://www.hellowork.com/fr-fr/emplois/85481930.html",
+    "text": "Commercial H/F Réacti's"
+   },
+   "kind": "www.hellowork.com",
+   "shape": {
+    "url": "https://www.hellowork.com/fr-fr/emplois/85481930.html#postuler",
+    "host": "www.hellowork.com",
+    "title": "Mission de Freelance Commercial Montpellier (34) - Recrutement par Réacti's | Hellowork",
+    "n": 6,
+    "fields": [
+     {
+      "tag": "input",
+      "n": "Firstname",
+      "id": "Answer_Firstname_Funnel",
+      "t": "text",
+      "req": true,
+      "l": "Prénom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "LastName",
+      "id": "Answer_LastName_Funnel",
+      "t": "text",
+      "req": true,
+      "l": "Nom",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "Email",
+      "id": "Answer_Email_Funnel",
+      "t": "email",
+      "req": true,
+      "l": "Email",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "JweHashResume",
+      "id": "394",
+      "t": "text",
+      "req": true,
+      "l": "CV",
+      "opts": null
+     },
+     {
+      "tag": "input",
+      "n": "upload",
+      "id": "c26",
+      "t": "file",
+      "req": true,
+      "l": "Ajouter mon CV",
+      "opts": null
+     },
+     {
+      "tag": "textarea",
+      "n": "MotivationLetter",
+      "id": "Answer_MotivationLetter_Funnel",
+      "t": "textarea",
+      "req": false,
+      "l": "Message au recruteur",
+      "opts": null
+     }
+    ],
+    "body": "Analyser mon CV Résumer l'offre Trouver mon job Trouver mon entreprise HC Ajouter l'offre aux favoris Le job Postuler Commercial H/F Réacti's Montpellier - 34 Indépendant Pas de sa"
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "text": "Conseiller Commercial H/F Dimo diagnostic",
+   "why": "pas de formulaire"
+  }
+ ],
+ "forms_reached": 3,
+ "login_note": "vérifié à la main sur une page protégée (session active)",
+ "login_stale_verdict": "bouton connexion introuvable"
+}

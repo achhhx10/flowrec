@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Flowrec — page de contrôle</title>
+  <style>
+    body { font: 15px/1.5 -apple-system, sans-serif; margin: 0; background: #f6f7f9; color: #1b1e24; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 24px 120px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    p.lead { color: #616a7a; margin: 0 0 28px; }
+    fieldset { border: 1px solid #d8dce4; border-radius: 10px; padding: 20px; margin: 0 0 20px; background: #fff; }
+    legend { padding: 0 8px; font-weight: 600; font-size: 13px; color: #3b4252; }
+    label { display: block; font-size: 12.5px; color: #4a5262; margin: 12px 0 5px; }
+    input[type=text], input[type=email], input[type=tel], select, textarea {
+      width: 100%; box-sizing: border-box; padding: 9px 11px; border: 1px solid #ccd2dc;
+      border-radius: 7px; font: inherit; background: #fff; }
+    textarea { min-height: 90px; resize: vertical; }
+    .row { display: flex; gap: 14px; } .row > * { flex: 1; }
+    button { padding: 11px 20px; border-radius: 8px; border: 0; font: inherit;
+      font-weight: 600; cursor: pointer; background: #2952e3; color: #fff; }
+    button.ghost { background: #eceff5; color: #2c3340; }
+    .hint { font-size: 12px; color: #7b8494; margin-top: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Nouvelle demande</h1>
+  <p class="lead">Page de contrôle — sert uniquement à vérifier l'enregistreur.</p>
+
+  <form id="request-form" action="/confirmation" method="post">
+    <fieldset>
+      <legend>Demandeur</legend>
+      <label for="fullname">Nom complet</label>
+      <input id="fullname" name="fullname" type="text" autocomplete="name">
+
+      <div class="row">
+        <div>
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+        </div>
+        <div>
+          <label for="phone">Téléphone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+      </div>
+
+      <label for="city">Ville</label>
+      <input id="city" name="city" type="text">
+
+      <label for="category">Catégorie</label>
+      <select id="category" name="category">
+        <option value="">— choisir —</option>
+        <option value="commercial">Commercial</option>
+        <option value="technique">Technique</option>
+        <option value="support">Support</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Demande</legend>
+      <label for="subject">Objet</label>
+      <input id="subject" name="subject" type="text" data-testid="request-subject">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message"></textarea>
+
+      <label for="attachment">Pièce jointe</label>
+      <input id="attachment" name="attachment" type="file">
+
+      <label><input type="checkbox" id="consent" name="consent"> J'accepte le traitement de mes données</label>
+    </fieldset>
+
+    <button type="submit" id="submit-btn" data-testid="submit-request">Envoyer la demande</button>
+    <button type="button" class="ghost" data-testid="reset-form">Réinitialiser</button>
+  </form>
+</main>
+</body>
+</html>
