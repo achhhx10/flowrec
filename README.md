@@ -1,5 +1,7 @@
 # flowrec — enregistrer un parcours, le rejouer
 
+> **Publication.** Développé en local avant publication (décembre 2026). Le dépôt contient le code complet, pas un squelette.
+
 Enregistre une session de navigation réelle dans Chrome, la compile en **workflow
 déclaratif** (YAML), puis rejoue ce workflow sur le site avec un profil Chrome
 persistant. Un seul mécanisme pour tous vos parcours : formulaire, back-office,
